@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=+25.2 Pin=C6-1
+Removed Pin From Net: NetName=GND Pin=C6-2
+Change Component Footprint: Designator=C6 Old Footprint=FP-KCM55L-6_1_5_3_3_1_2-C-MFG New Footprint=CAPC1206(3216)190_N
+Change Component Comment : Designator=C6 Old Comment=KCM55LR7YA106KH01K New Comment=CAP 10uF 50V X5R
+Change Managed Component Library Link : Designator=C6 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=088DD28D-530A-4DB2-96BE-B188C1479C27 New ItemGUID=F015B3DF-B25D-41D5-A36C-13523F1A77BC Old RevisionGUID=13FD69E5-AC91-4CAD-B878-813B106C3553 New RevisionGUID=5AB36C66-0826-48E8-8AC9-18658EF7BBFE
+Change component parameters: Designator = "C6" ("C6"); Footprint = "FP-KCM55L-6_1_5_3_3_1_2-C-MFG"; UniqueID = "\VOYKHNKN" ("\VOYKHNKN")
+Change component parameters (AddParameter): Name = "Case-EIA"; Value = "1206"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case-Metric"; Value = "3216"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "MSASU31LBB5106MTNA01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Thickness"; Value = "1.9 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rated Voltage"; Value = "10 V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=+25.2 Pin=C6-2
